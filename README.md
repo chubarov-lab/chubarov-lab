@@ -66,7 +66,7 @@ PCR Diagnostics & Oligonucleotide Chemistry · Drug Delivery & Nanomedicine · C
 
 **Computational Tools**
 - Scientific computing, data analysis, AI-assisted coding, and visualization
-- Python, MATLAB, PyMOL, OriginLab, ChemOffice, Topspin
+- Python (NumPy, Pandas, Matplotlib), MATLAB, PyMOL, OriginLab, ChemOffice, Topspin
 - AI-assisted approaches for protein structure prediction and analysis (AlphaFold 3)
 - Basic training in molecular dynamics simulations
 - Scientific database and literature search (e.g., Reaxys)

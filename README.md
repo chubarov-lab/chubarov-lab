@@ -89,7 +89,7 @@ Structural Biophysics · Chemical Biology & Bioconjugation · PCR Diagnostics & 
 - in-cell EPR, CW-EPR, PELDOR
 - Basics of fluorescence microscopy and imaging
 - Isothermal titration calorimetry (ITC)
-- Microscale Thermophoresis(MST)
+- Microscale Thermophoresis (MST)
 - Familiar with surface plasmon resonance (SPR)
 
 **Drug Delivery & Nanomedicine**

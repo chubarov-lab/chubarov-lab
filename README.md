@@ -1,15 +1,15 @@
 ## Hi I'm Alexey Chubarov. 
 ### PhD in Chemistry
-**Biopharmaceutical R&D | Chemical Biology | Molecular Diagnostics | Drug Delivery & Nanomedicine | Structural Biophysics | Python**
+**Structural Biphysics | Biopharmaceutical R&D | Chemical Biology | Molecular Diagnostics | Drug Delivery & Nanomedicine | Python**
 
 🧬 *Bridging Chemistry, Biology, Biophysics & Computational Science*
 
-PhD scientist with 10+ years of interdisciplinary experience in bioorganic chemistry, biochemistry, structural biology, nanomedicine, and biomedical research. Experienced in developing molecular diagnostics, functional nanomaterials, drug delivery platforms, and biomolecular probes.
+PhD scientist with 10+ years of interdisciplinary experience in biophysics, bioorganic chemistry, biochemistry, structural biology, nanomedicine, and biomedical research. Experienced in developing molecular diagnostics, functional nanomaterials, drug delivery platforms, and biomolecular probes.
 My research combines experimental chemistry, molecular biology, spectroscopy, and computational approaches to translate fundamental research into biomedical and pharmaceutical applications.
 
 #### Research Areas
 
-PCR Diagnostics & Oligonucleotide Chemistry · Drug Delivery & Nanomedicine · Chemical Biology & Bioconjugation · Protein Chemistry & Biomolecular Engineering · Structural Biophysics · Cancer Imaging 
+Structural Biophysics · Chemical Biology & Bioconjugation · PCR Diagnostics & Oligonucleotide Chemistry · Drug Delivery & Nanomedicine ·  Protein Chemistry & Biomolecular Engineering · Cancer Imaging 
 
 📍 Berlin, Germany · **Open to Scientist roles in industry R&D, Germany**
 
@@ -88,7 +88,9 @@ PCR Diagnostics & Oligonucleotide Chemistry · Drug Delivery & Nanomedicine · C
 - NMR (¹⁹F, ³¹P, ¹H, ¹³C), 2D NMR, MRI (¹⁹F and ¹H), relaxivity
 - in-cell EPR, CW-EPR, PELDOR
 - Basics of fluorescence microscopy and imaging
-- Familiar with isothermal titration calorimetry (ITC), surface plasmon resonance (SPR)
+- Isothermal titration calorimetry (ITC)
+- Microscale Thermophoresis(MST)
+- Familiar with surface plasmon resonance (SPR)
 
 **Drug Delivery & Nanomedicine**
 - Magnetic nanoparticles and nanocomposites (MNP)
